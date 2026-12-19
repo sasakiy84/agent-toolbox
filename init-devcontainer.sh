@@ -51,6 +51,7 @@ if [ -f ".devcontainer/devcontainer.json" ]; then echo ".devcontainer/devcontain
 	"postCreateCommand": {
 		"codex": "curl -fsSL https://chatgpt.com/codex/install.sh | CODEX_NON_INTERACTIVE=1 sh",
 		"claude": "curl -fsSL https://claude.ai/install.sh | bash",
+		"agy": "curl -fsSL https://antigravity.google/cli/install.sh | bash",
 		"uv": "curl -LsSf https://astral.sh/uv/install.sh | sh",
 		"bun": "curl -fsSL https://bun.com/install | bash",
 		"playwright-cli": "npm install -g @playwright/cli@latest && playwright-cli install-browser chromium --with-deps && playwright-cli install --skills=agents --global && playwright-cli install --skills=claude --global",
