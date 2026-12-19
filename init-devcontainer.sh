@@ -37,7 +37,9 @@ if [ -f ".devcontainer/devcontainer.json" ]; then echo ".devcontainer/devcontain
 		"source=anthropic-config,target=/home/vscode/.config/anthropic,type=volume",
 		"source=codex-config-${localWorkspaceFolderBasename}-${devcontainerId},target=/home/vscode/.codex,type=volume",
 		"source=copilot-config,target=/home/vscode/.copilot,type=volume",
-		"source=gh-config-${localWorkspaceFolderBasename}-${devcontainerId},target=/home/vscode/.config/gh,type=volume"
+		"source=gh-config-${localWorkspaceFolderBasename}-${devcontainerId},target=/home/vscode/.config/gh,type=volume",
+		"source=gemini-config-${localWorkspaceFolderBasename}-${devcontainerId},target=/home/vscode/.gemini,type=volume",
+    	"source=antigravity-config-${localWorkspaceFolderBasename}-${devcontainerId},target=/home/vscode/.config/antigravity,type=volume"
 	],
 	"containerEnv": {
 		"CLAUDE_CONFIG_DIR": "/home/vscode/.claude"
